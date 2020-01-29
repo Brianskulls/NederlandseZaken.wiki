@@ -1,6 +1,10 @@
 # Alle links van de website
 
+
+### Home
 / = home
+
+### Info
 /info = informatie / about-us
 
 ### Admin
