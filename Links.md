@@ -3,7 +3,7 @@
 / = home
 /info = informatie / about-us
 
-###Admin
+### Admin
 /admin = admin
 /admin/evenementen = Lijst van alle evenementen voor de admin
 /admin/toevoegen = Een evenement toevoegen
